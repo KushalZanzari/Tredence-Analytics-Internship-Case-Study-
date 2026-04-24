@@ -20,13 +20,11 @@ A PyTorch implementation of a hybrid CNN + feed-forward neural network that **le
 
 > The bimodal distribution (spike at 0 = pruned, cluster near 1 = active) is the hallmark of successful self-pruning via L1 regularisation.
 
-<details>
-<summary>View other plots</summary>
 
-**Per-Layer Sparsity**
+### Per-Layer Sparsity 
 ![Per-Layer Sparsity](results/per_layer_sparsity.png)
 
-</details>
+
 
 ---
 
